@@ -1,0 +1,5 @@
+DXY: 5623 daily rows, no missing/duplicates; Date parsed from text; sorted ascending
+Oil: 526 monthly rows (1983-03..2026-12); only missing = first row's change (no impact on price)
+Gold: 847 monthly rows (1950-01..2020-07); no missing
+Bitcoin: 3.77M one-minute rows -> resampled to daily (last close of day); 31 empty days forward-filled; resampled to monthly mean
+Common monthly window: 2015-10 to 2020-07 (58 months)
